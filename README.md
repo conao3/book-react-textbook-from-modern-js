@@ -1,4 +1,4 @@
-# React Textbook from Modern JavaScript
+# book-react-textbook-from-modern-js
 
 A hands-on learning repository for React development, following the "Modern JavaScript" textbook curriculum.
 
