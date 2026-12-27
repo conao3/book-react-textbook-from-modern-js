@@ -1,59 +1,38 @@
 # book-react-textbook-from-modern-js
 
-A hands-on learning repository for React development, following the "Modern JavaScript" textbook curriculum.
+Working through React textbook chapters in TypeScript benefits from self-contained project directories where each concept runs in isolation. `book-react-textbook-from-modern-js` implements three standalone exercises following the "Modern JavaScript" textbook curriculum using React 19 (`^19.3.1`), TypeScript, and Parcel 2.
 
-![Demo](./img/output.gif)
+## Quick Start
 
-[![License](https://img.shields.io/github/license/conao3/book-react-textbook-from-modern-js.svg?style=flat-square)](https://github.com/conao3/book-react-textbook-from-modern-js/blob/master/LICENSE)
-[![Release](https://img.shields.io/github/tag/conao3/book-react-textbook-from-modern-js.svg?style=flat-square)](https://github.com/conao3/book-react-textbook-from-modern-js/releases)
-
-## Overview
-
-This repository contains chapter-by-chapter exercises from the React sections of the "Modern JavaScript" textbook. Each chapter builds on previous concepts to provide a progressive learning path.
-
-## Tech Stack
-
-- **React 17** with TypeScript
-- **styled-components** for CSS-in-JS styling
-- **Parcel** as the build tool
-
-## Project Structure
-
-```
-.
-├── chapter4/          # React fundamentals and components
-├── chapter5/          # Context API and providers
-├── chapter-a/         # Custom hooks and advanced patterns
-└── img/               # Demo assets
-```
-
-## Getting Started
-
-Navigate to any chapter directory and run:
+Each chapter is an independent directory with its own dependencies. Enter a chapter folder, install packages, and start Parcel directly on `public/index.html`:
 
 ```bash
+git clone https://github.com/conao3/book-react-textbook-from-modern-js.git
+cd book-react-textbook-from-modern-js/chapter4
 yarn install
-yarn start
+yarn parcel public/index.html
 ```
 
-## Topics Covered
+You can also launch Parcel with `npx`:
 
-- **Chapter 4**: Component composition and props
-- **Chapter 5**: Context API, AdminFlagProvider pattern
-- **Chapter A**: Custom hooks (`useMemoList`), component organization
+```bash
+npx parcel public/index.html
+```
 
-## Contributing
+## Preview
 
-Contributions are welcome. Feel free to open issues or submit pull requests.
+[./img/output.gif]
+
+## Exercises
+
+| Directory | Topic | Key Implementation |
+| --- | --- | --- |
+| `chapter4` | State and props | Component state updates and prop passing |
+| `chapter5` | Context API | Shared flag state via `AdminFlagProvider` |
+| `chapter-a` | CSS-in-JS | Component styling with `styled-components` |
+
+All three exercises run on React 19 (`^19.3.1`), TypeScript, and Parcel 2.
 
 ## License
 
-Apache License 2.0
-
-Copyright (c) Naoya Yamashita
-
-See [LICENSE](./LICENSE) for details.
-
-## Author
-
-Naoya Yamashita ([@conao3](https://github.com/conao3))
+Licensed under the [Apache License 2.0](LICENSE).
