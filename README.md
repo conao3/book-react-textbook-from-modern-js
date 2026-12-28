@@ -21,7 +21,7 @@ npx parcel public/index.html
 
 ## Preview
 
-[./img/output.gif]
+![Output](./img/output.gif)
 
 ## Exercises
 
